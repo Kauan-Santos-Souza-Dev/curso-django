@@ -4,11 +4,6 @@ from django.http import HttpResponse
 
 def home(request):
     return render(request, 'receitas/home.html', status=204, context={
-        'name':'Kauan'
+        'name':'Kauan',
     })
 
-def sobre(request):
-    return HttpResponse("Sobre")
-
-def contato(request):
-    return render(request, 'receitas/contato.html')
