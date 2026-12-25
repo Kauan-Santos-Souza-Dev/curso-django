@@ -22,7 +22,3 @@ urlpatterns = [
     path('', include('receitas.urls'))
 
 ]
-
-
-
-
